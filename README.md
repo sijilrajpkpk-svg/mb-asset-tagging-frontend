@@ -1,0 +1,1 @@
+# mb-asset-tagging-frontend
